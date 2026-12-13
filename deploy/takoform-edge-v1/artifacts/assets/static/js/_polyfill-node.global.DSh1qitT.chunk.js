@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime.BWaJ3C7D.chunk.js";var t,n=e((()=>{t=typeof global<`u`?global:typeof self<`u`?self:typeof window<`u`?window:{}}));export{n,t};

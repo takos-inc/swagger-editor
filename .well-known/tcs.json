@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "swagger-editor",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "openapi",
+    "swagger",
+    "api",
+    "editor"
+  ],
+  "suggestedName": "swagger-editor",
+  "name": {
+    "ja": "Swagger Editor",
+    "en": "Swagger Editor"
+  },
+  "description": {
+    "ja": "OpenAPI・Swagger・AsyncAPI 仕様書を YAML / JSON で編集・検証しながら、リアルタイムに API ドキュメントをプレビューできるブラウザ完結型エディタです。",
+    "en": "An interactive browser-based editor and validator for designing OpenAPI, Swagger, and AsyncAPI specifications with live API documentation preview."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "public/swagger-editor-icon-512x512.png"
+}
